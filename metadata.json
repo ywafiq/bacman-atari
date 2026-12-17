@@ -1,0 +1,6 @@
+{
+  "name": "باك-مان الأتاري | Bacman",
+  "description": "لعبة متاهة كلاسيكية مستوحاة من ألعاب الأتاري القديمة مع ترجمة صوتية فورية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
